@@ -1,10 +1,10 @@
 :root{
-  --chilli:#8c1c13;
-  --manjal:#f2a900;
-  --karuvepilai:#1f5c3a;
-  --kumkum:#c2185b;
+  --chilli:#5b1a8b;      /* main purple */
+  --manjal:#f2a900;      /* gold accent */
+  --karuvepilai:#3b1260; /* dark purple: cart */
+  --kumkum:#9c27b0;
   --paal:#fff8e7;
-  --ink:#2b120c;
+  --ink:#22102e;         /* footer, text */
   /* saree temple border */
   --border:conic-gradient(from 135deg at top,#0000,var(--manjal) 1deg 90deg,#0000 91deg) top/24px 12px repeat-x;
 }
@@ -72,3 +72,6 @@ footer h2{color:var(--manjal);margin-bottom:14px}
   .products h2,.about h2,.cart-section h2{font-size:36px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+h1,h2,h3,.logo{font-family:'Playfair Display','Noto Serif Tamil',serif;font-weight:700;line-height:1.25}
+.hero-content h1{font-size:54px}
+@media(max-width:900px){.hero-content h1{font-size:36px}}
